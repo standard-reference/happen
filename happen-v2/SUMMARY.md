@@ -1,0 +1,17 @@
+# Table of contents
+
+* [Welcome to Happen V2](README.md)
+* [Core concepts](core-concepts/README.md)
+  * [Nodes and trees](core-concepts/nodes-and-trees.md)
+  * [Contracts and challenges](core-concepts/contracts-and-challenges.md)
+  * [Actions and effects](core-concepts/actions-and-effects.md)
+* [Writing handlers](writing-handlers/README.md)
+  * [Handlers and lines](writing-handlers/handlers-and-lines.md)
+  * [Flows](writing-handlers/flows.md)
+  * [Errors and parking](writing-handlers/errors-and-parking.md)
+* [Communication](communication/README.md)
+  * [Calls and answers](communication/calls-and-answers.md)
+  * [Waiting and the waiting graph](communication/waiting-and-the-waiting-graph.md)
+* [Guarantees and state](guarantees-and-state/README.md)
+  * [Guarantees](guarantees-and-state/guarantees.md)
+  * [State and persistence](guarantees-and-state/state-and-persistence.md)
