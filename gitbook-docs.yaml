@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Happen V2
+  structure:
+    - type: space
+      key: space-1
+      title: Happen V2
+      path: happen-v2
+      default: true
+      content:
+        directory: ./happen-v2
