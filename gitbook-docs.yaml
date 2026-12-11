@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Happen
+  structure:
+    - type: space
+      key: space-1
+      title: Happen
+      path: mightydev
+      default: true
+      content:
+        directory: ./happen
